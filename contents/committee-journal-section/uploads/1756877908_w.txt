@@ -1,0 +1,29 @@
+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
+
+
+
+CREATE TABLE `hearing_journal` (
+  `id` INT(11) NOT NULL AUTO_INCREMENT,
+  `date` VARCHAR(255) NOT NULL,
+  `time` VARCHAR(255) NOT NULL,
+  `committee` VARCHAR(255) NOT NULL,
+  `ordinance` VARCHAR(255) NOT NULL,
+  `chairperson` VARCHAR(255) NOT NULL,
+  `pdiscarticipants` TEXT NOT NULL,
+  `openingStatement` TEXT NOT NULL,
+  `agendaItems` TEXT NOT NULL,
+  `discussions` TEXT NOT NULL,
+  `closing` TEXT NOT NULL,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE `citizen_feedback` (
+  `id` INT(11) NOT NULL AUTO_INCREMENT,
+  `name` VARCHAR(255) NOT NULL,
+  `ordinance` VARCHAR(255) NOT NULL,
+  `feedback` TEXT NOT NULL,
+  `sentiment` VARCHAR(50) NOT NULL,
+  `keywords` TEXT NOT NULL,
+  `date_submitted` VARCHAR(255) NOT NULL,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
